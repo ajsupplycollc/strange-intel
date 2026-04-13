@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+node_modules/
+.next/
+dist/
+build/
+*.log
+digest_queue.jsonl
+.DS_Store
